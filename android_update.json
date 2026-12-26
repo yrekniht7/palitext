@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "1.3.5",
-  "notes": "「笔记」升级为「收藏」，支持选段、搜索、合并和拆分，原笔记保留在「历史笔记」。查找按命中次数统计，可多选范围。校订目录简繁用字，更新汇文明朝体。正式版直接覆盖安装。旧包请勿卸载或清除数据，按官网说明迁移。",
-  "notesHant": "「筆記」升級為「收藏」，支援選段、搜尋、合併和拆分，原筆記保留在「歷史筆記」。搜尋依命中次數統計，可複選範圍。校訂目錄簡繁用字，更新匯文明朝體。正式版直接覆蓋安裝。舊版請勿解除安裝或清除資料，依官網說明移轉。",
-  "notesEn": "Favorites replaces Notes. Save, search, merge or split passages. Find existing notes in Previous Notes. Search now counts occurrences and supports multiple filters. Updated catalog and fonts. Install in place. Legacy users, keep the old app and data and follow the migration guide on the website.",
-  "apkUrl": "https://github.com/yrekniht7/palitext/releases/download/android-v1.3.5/palihelper-1.3.5.apk"
+  "versionCode": 26,
+  "versionName": "1.3.6",
+  "notes": "新增《杂阿含经论会编》（正闻本），可从经号跳转至对应的《杂阿含经》。修复行距异常和误跳转，优化字号、翻经器和选文菜单。收藏卡片可展开并逐段查看原文，统一两种 Pāli 文本添加页面。正式版可直接覆盖安装。旧包用户请勿卸载或清除数据，按官网说明迁移。",
+  "notesHant": "新增《雜阿含經論會編》（正聞本），可從經號跳至對應的《雜阿含經》。修正行距異常及誤跳轉，改善字號、翻經器與選文選單。收藏卡片可展開並逐段查看原文，統一兩種 Pāli 文本的新增頁面。正式版可直接覆蓋安裝。舊版使用者請勿解除安裝或清除資料，請依官網說明移轉。",
+  "notesEn": "Read the Zhengwen edition of 雜阿含經論會編 and follow links to the corresponding Saṃyukta Āgama texts. Fixed line spacing and unintended navigation. Improved reading controls, text selection, Favorites and Pāli downloads. Update in place. Legacy users, keep the old app and data and follow the migration guide on the website.",
+  "apkUrl": "https://github.com/yrekniht7/palitext/releases/download/android-v1.3.6/palihelper-1.3.6.apk"
 }
